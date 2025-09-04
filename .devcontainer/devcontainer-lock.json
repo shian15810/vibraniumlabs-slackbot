@@ -1,9 +1,9 @@
 {
   "features": {
     "ghcr.io/devcontainers-extra/features/turborepo-npm:1": {
-      "version": "1.0.11",
-      "resolved": "ghcr.io/devcontainers-extra/features/turborepo-npm@sha256:1d01e3ddb138262fcf76a154790fd1ad31c7623bfc650f68fc3a1bfa13247ec1",
-      "integrity": "sha256:1d01e3ddb138262fcf76a154790fd1ad31c7623bfc650f68fc3a1bfa13247ec1"
+      "version": "1.0.12",
+      "resolved": "ghcr.io/devcontainers-extra/features/turborepo-npm@sha256:c6ed8b60b3554beadb85499deac36cd8c1dbafcb19452f6f8349fc6f791ba1d6",
+      "integrity": "sha256:c6ed8b60b3554beadb85499deac36cd8c1dbafcb19452f6f8349fc6f791ba1d6"
     }
   }
 }
